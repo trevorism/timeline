@@ -59,7 +59,7 @@ dependencies {
     compileOnly("io.micronaut.openapi:micronaut-openapi"){
         exclude module:"slf4j-nop"
     }
-    implementation "com.trevorism:micronaut-utility-beans:3.0.1"
+    implementation "com.trevorism:micronaut-utility-beans:3.0.3"
     implementation 'com.trevorism:micronaut-ui-auth:2.0.1'
 
     testImplementation 'com.trevorism:test-result-events:0.3.0'
