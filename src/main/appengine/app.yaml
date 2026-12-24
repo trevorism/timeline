@@ -1,6 +1,6 @@
 runtime: java25
 service: timeline
-entrypoint: java -jar timeline-all.jar
+entrypoint: java -XX:TieredStopAtLevel=1 -XX:AOTCache=app.aot -jar timeline-all.jar
 handlers:
   - url: /.*
     secure: always
